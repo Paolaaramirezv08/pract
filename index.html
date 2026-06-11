@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tablas</title>
+</head>
+<body>
+  <h1>Tabla de Multiplicar Interactiva</h1>
+
+  <script>
+    let numero;
+
+    while (true) {
+      let entrada = prompt("Ingresar un número para generar su tabla de multiplicar:");
+
+      numero = parseInt(entrada);
+
+      if (!isNaN(numero)) {
+        break;
+      }
+
+      alert("Por favor, ingresa un número válido.");
+    }
+
+    document.write(`<h2>Tabla de multiplicar del ${numero}</h2>`);
+    console.log(`Tabla de multiplicar del ${numero}:`);
+
+    for (let i = 1; i <= 10; i++) {
+      let resultado = numero * i;
+      document.write(`${numero} × ${i} = ${resultado} <br>`);
+      console.log(`${numero} × ${i} = ${resultado}`);
+    }
+  </script>
+</body>
+</html>
